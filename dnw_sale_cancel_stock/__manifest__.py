@@ -9,6 +9,6 @@
     "license": "LGPL-3",
     "depends": ["sale_stock"],
     "data": ["data/mail_activity_type.xml", "views/sale_order_views.xml", "views/stock_picking_views.xml"],
-    "images": ["static/description/cover.png", "static/description/cover_screenshot.png"],
+    "images": ["static/description/cover.png"],
     "installable": True,
 }
