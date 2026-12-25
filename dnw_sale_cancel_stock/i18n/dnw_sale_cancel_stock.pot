@@ -4,7 +4,7 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Project-Id-Version: Odoo Server 17.0-20260619\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-25 03:32+0000\n"
 "PO-Revision-Date: 2026-12-25 03:32+0000\n"
@@ -18,18 +18,21 @@ msgstr ""
 #. module: dnw_sale_cancel_stock
 #. odoo-python
 #: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+#, python-format
 msgid "%(quantity)s %(unit)s %(product)s in %(location)s"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock
 #. odoo-python
 #: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+#, python-format
 msgid "%s was cancelled: bring the goods back"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock
 #. odoo-python
 #: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+#, python-format
 msgid "All goods of this order are back in stock or already on their way."
 msgstr ""
 
@@ -50,21 +53,9 @@ msgid "Brings Back Goods Of"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock
-#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__display_name
-#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__display_name
-msgid "Display Name"
-msgstr ""
-
-#. module: dnw_sale_cancel_stock
 #: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__dnw_goods_left_note
 #: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__dnw_goods_left_note
 msgid "Goods Left Behind"
-msgstr ""
-
-#. module: dnw_sale_cancel_stock
-#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__id
-#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__id
-msgid "ID"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock

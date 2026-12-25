@@ -2,7 +2,7 @@
 
 ## Problem
 
-Your warehouse picks, packs and ships in separate steps. Ten lamps are picked and packed, then the order is cancelled. In Odoo 19 the ten lamps stay in Output. Nobody gets a task. Odoo counts them as free, but the next order cannot reserve them. We repeated this on Odoo 19, 18 and 17 before we built the module.
+Your warehouse picks, packs and ships in separate steps. Ten lamps are picked and packed, then the order is cancelled. In Odoo 17 the ten lamps stay in Output. Nobody gets a task. Odoo counts them as free, but the next order cannot reserve them. We repeated this on Odoo 19, 18 and 17 before we built the module.
 
 ## The module must
 
