@@ -2,7 +2,7 @@ from collections import defaultdict
 
 from odoo import _, api, fields, models
 from odoo.exceptions import UserError
-from odoo.tools import float_compare, float_repr
+from odoo.tools import float_repr
 
 
 class SaleOrder(models.Model):
@@ -34,14 +34,13 @@ class SaleOrder(models.Model):
                 net[move.product_id, move.location_id] -= move.product_qty
         left = {}
         for (product, location), quantity in net.items():
-            rounding = product.uom_id.rounding
             stock = location.warehouse_id.lot_stock_id
-            if location.usage != "internal" or not stock or location._child_of(stock) or float_compare(quantity, 0, precision_rounding=rounding) <= 0:
+            if location.usage != "internal" or not stock or location._child_of(stock) or product.uom_id.compare(quantity, 0) <= 0:
                 continue
             # goods that somebody already took away by hand are no longer there
             free = self.env["stock.quant"].sudo()._get_available_quantity(product, location)
             quantity = min(quantity, free)
-            if float_compare(quantity, 0, precision_rounding=rounding) > 0:
+            if product.uom_id.compare(quantity, 0) > 0:
                 left[product, location] = quantity
         return left
 
@@ -111,7 +110,7 @@ class SaleOrder(models.Model):
                 "move_ids": [fields.Command.create({
                     "product_id": product.id,
                     "product_uom_qty": quantity,
-                    "product_uom": product.uom_id.id,
+                    "uom_id": product.uom_id.id,
                     "location_id": location.id,
                     "location_dest_id": warehouse.lot_stock_id.id,
                 }) for product, quantity in goods],

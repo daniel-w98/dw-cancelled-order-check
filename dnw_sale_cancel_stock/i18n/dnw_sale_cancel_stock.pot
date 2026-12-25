@@ -4,10 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Project-Id-Version: Odoo Server 20.0-20261203\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-25 03:32+0000\n"
-"PO-Revision-Date: 2026-12-25 03:32+0000\n"
+"POT-Creation-Date: 2026-12-25 07:04+0000\n"
+"PO-Revision-Date: 2026-12-25 07:04+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -50,6 +50,11 @@ msgid "Brings Back Goods Of"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock
+#: model:ir.module.module,shortdesc:base.module_dnw_sale_cancel_stock
+msgid "Cancelled Order Check"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
 #: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__display_name
 #: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__display_name
 msgid "Display Name"
@@ -70,6 +75,13 @@ msgstr ""
 #. module: dnw_sale_cancel_stock
 #: model:ir.model,name:dnw_sale_cancel_stock.model_sale_order
 msgid "Sales Order"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.module.module,summary:base.module_dnw_sale_cancel_stock
+msgid ""
+"See the goods that a cancelled sales order left outside the stock, and bring"
+" them back with one button"
 msgstr ""
 
 #. module: dnw_sale_cancel_stock

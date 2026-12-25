@@ -1,4 +1,4 @@
-# Cancelled Order Check for Odoo 19
+# Cancelled Order Check for Odoo 20
 
 See the goods that a cancelled sales order left outside the stock, and bring them back with one button. Free and open source.
 
@@ -6,7 +6,7 @@ See the goods that a cancelled sales order left outside the stock, and bring the
 
 ## The problem
 
-Your warehouse picks, packs and ships in separate steps. Ten lamps are picked and packed, then the order is cancelled. In Odoo 19 the ten lamps stay in Output. Nobody gets a task. Odoo counts them as free, but the next order cannot reserve them.
+Your warehouse picks, packs and ships in separate steps. Ten lamps are picked and packed, then the order is cancelled. In Odoo 20 the ten lamps stay in Output. Nobody gets a task. Odoo counts them as free, but the next order cannot reserve them.
 
 ## What it does
 
@@ -18,7 +18,7 @@ Your warehouse picks, packs and ships in separate steps. Ten lamps are picked an
 
 ## Install
 
-1. Download this repository, branch `19.0`, and add its folder to `addons_path`.
+1. Download this repository, branch `20.0`, and add its folder to `addons_path`.
 2. Restart Odoo. Turn on developer mode and choose **Apps > Update Apps List**.
 3. Remove the **Apps** filter, search for **Cancelled Order Check** and press **Activate**.
 
@@ -26,7 +26,7 @@ It needs: Sales and Inventory. Try new modules on a copy of your database first.
 
 ## Good to know
 
-- This branch is for Odoo 19. Branches `18.0` and `17.0` are for Odoo 18 and 17.
+- This branch is for Odoo 20. Branches `19.0`, `18.0` and `17.0` are for Odoo 19, 18 and 17.
 - Only for warehouses that deliver in two or three steps. With one step nothing is left behind.
 - Only for products that are counted in stock.
 - No goods are moved without a person.

@@ -1,6 +1,6 @@
 {
     "name": "Cancelled Order Check",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "summary": "See the goods that a cancelled sales order left outside the stock, and bring them back with one button",
     "category": "Inventory/Inventory",
     "author": "Daniel Widjojo",

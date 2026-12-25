@@ -1,6 +1,6 @@
 from odoo import Command
 from odoo.exceptions import UserError
-from odoo.tests import Form, TransactionCase, new_test_user, tagged
+from odoo.tests import TransactionCase, new_test_user, tagged
 
 
 @tagged("post_install", "-at_install")
@@ -134,10 +134,9 @@ class TestCancelStock(TransactionCase):
         self.warehouse.delivery_steps = "pick_ship"
         order = self._order()
         pick = self._step(order)
-        wizard = Form(self.env["stock.return.picking"].with_context(active_id=pick.id, active_ids=pick.ids, active_model="stock.picking")).save()
-        wizard.product_return_moves.quantity = 10
-        result = wizard.create_returns() if hasattr(wizard, "create_returns") else wizard.action_create_returns()
-        back = self.env["stock.picking"].browse(result["res_id"])
+        back = pick._create_return()
+        back.move_ids.product_uom_qty = 10
+        back.action_confirm()
         back.move_ids.quantity = 10
         back.move_ids.picked = True
         back._action_done()
