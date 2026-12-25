@@ -25,9 +25,7 @@ See the goods that a cancelled sales order left outside the stock, and bring the
 
 ## Contact
 
-Found a problem or missing something? Write to [hello@danielwidjojo.dev](mailto:hello@danielwidjojo.dev). Please add your Odoo version, the edition and the steps.
-
-Need an Odoo implementation, a custom module or training? See [danielwidjojo.dev](https://danielwidjojo.dev).
+Found a problem or missing something? Write to hello@danielwidjojo.dev. Please add your Odoo version, the edition and the steps.
 
 ## Licence
 
