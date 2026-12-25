@@ -47,7 +47,7 @@ class SaleOrder(models.Model):
 
     def _dnw_goods_text(self, goods):
         """For example: 10 Units Lamp in WH/Output, 2 Units Table in WH/Output."""
-        digits = self.env["decimal.precision"].precision_get("Product Unit")
+        digits = self.env["decimal.precision"].precision_get("Product Unit of Measure")
         parts = []
         for (product, location), quantity in goods.items():
             parts.append(_(
@@ -80,7 +80,7 @@ class SaleOrder(models.Model):
                 tasks[lines.sorted("id")[-1].picking_id][product, location] = quantity
         for picking, goods in tasks.items():
             managers = self.env["res.users"].sudo().search([
-                ("all_group_ids", "in", self.env.ref("stock.group_stock_manager").ids),
+                ("groups_id", "in", self.env.ref("stock.group_stock_manager").ids),
                 ("company_ids", "in", picking.company_id.ids),
             ], order="id", limit=1)
             users = (picking.user_id, next(iter(goods))[0].with_company(picking.company_id).responsible_id, self.env.user)
@@ -109,6 +109,7 @@ class SaleOrder(models.Model):
                 "origin": order.name,
                 "dnw_cancelled_order_id": order.id,
                 "move_ids": [fields.Command.create({
+                    "name": product.display_name,
                     "product_id": product.id,
                     "product_uom_qty": quantity,
                     "product_uom": product.uom_id.id,

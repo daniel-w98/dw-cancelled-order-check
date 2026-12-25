@@ -1,4 +1,4 @@
-# Test report: Cancelled Order Check, Odoo 19
+# Test report: Cancelled Order Check, Odoo 18
 
 Date: 25 December 2026.
 
