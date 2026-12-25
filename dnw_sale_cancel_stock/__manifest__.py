@@ -3,7 +3,7 @@
     "version": "18.0.1.0.0",
     "summary": "Cancel order, cancel sale order, canceled order: see the goods that a cancelled sales order left outside the stock, and bring them back with one button",
     "category": "Inventory/Inventory",
-    "author": "Daniel Widjojo",
+    "author": "Daniel Widjojo, danielwidjojo.dev",
     "website": "https://danielwidjojo.dev",
     "support": "hello@danielwidjojo.dev",
     "license": "LGPL-3",
