@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_order_form" model="ir.ui.view">
+        <field name="name">sale.order.form.dnw.cancel.stock</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.view_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <div class="alert alert-warning d-flex align-items-center gap-3 mb-0" role="alert" invisible="not dnw_goods_left_note">
+                    <div class="flex-grow-1">This order is cancelled, but these goods are not back in stock: <field name="dnw_goods_left_note" class="fw-bold" nolabel="1"/></div>
+                    <button name="action_dnw_bring_back" type="object" string="Bring Back to Stock" class="btn-secondary text-nowrap" groups="stock.group_stock_user"/>
+                </div>
+            </xpath>
+        </field>
+    </record>
+</odoo>

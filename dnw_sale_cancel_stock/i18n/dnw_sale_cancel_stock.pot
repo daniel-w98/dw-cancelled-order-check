@@ -1,0 +1,88 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* dnw_sale_cancel_stock
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0-20260817\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-25 03:32+0000\n"
+"PO-Revision-Date: 2026-12-25 03:32+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: dnw_sale_cancel_stock
+#. odoo-python
+#: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+msgid "%(quantity)s %(unit)s %(product)s in %(location)s"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#. odoo-python
+#: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+msgid "%s was cancelled: bring the goods back"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#. odoo-python
+#: code:addons/dnw_sale_cancel_stock/models/sale_order.py:0
+msgid "All goods of this order are back in stock or already on their way."
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:mail.activity.type,name:dnw_sale_cancel_stock.activity_bring_back
+msgid "Bring Back Goods"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model_terms:ir.ui.view,arch_db:dnw_sale_cancel_stock.view_order_form
+#: model_terms:ir.ui.view,arch_db:dnw_sale_cancel_stock.view_picking_form
+msgid "Bring Back to Stock"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__dnw_cancelled_order_id
+msgid "Brings Back Goods Of"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__display_name
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__dnw_goods_left_note
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__dnw_goods_left_note
+msgid "Goods Left Behind"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_sale_order__id
+#: model:ir.model.fields,field_description:dnw_sale_cancel_stock.field_stock_picking__id
+msgid "ID"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model,name:dnw_sale_cancel_stock.model_sale_order
+msgid "Sales Order"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model_terms:ir.ui.view,arch_db:dnw_sale_cancel_stock.view_picking_form
+msgid "The order was cancelled, but these goods are not back in stock:"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model_terms:ir.ui.view,arch_db:dnw_sale_cancel_stock.view_order_form
+msgid "This order is cancelled, but these goods are not back in stock:"
+msgstr ""
+
+#. module: dnw_sale_cancel_stock
+#: model:ir.model,name:dnw_sale_cancel_stock.model_stock_picking
+msgid "Transfer"
+msgstr ""
